@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  justify-content: center; /* horizontalno */
+  align-items: center; /* vertikalno */
+  height: 100vh; /* visina cijelog ekrana */
+  margin: 0;
+}
+
+p {
+  font-size: 1.5rem;
+}
+
+.resetBtn {
+  margin: 40px 0 0;
+  font-size: 1rem;
+}
